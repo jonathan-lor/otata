@@ -55,7 +55,7 @@ meant for the other platform is refused.
 
 Publishes build incrementally by default. `--builder archive` uses `xcodebuild
 archive` + export instead, which rebuilds everything every time and will be
-noticeably slower. It does however produce a smaller payload. See [gotchas](gotchas.md).
+noticeably slower. It does however produce a smaller payload.
 
 An Android publish runs the project's own Gradle wrapper: `assemble` for the
 selected variant, on its module, with the log at

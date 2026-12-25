@@ -1,6 +1,6 @@
 # Getting Started
 
-This guide sets up otata with Tailscale on a Mac or Linux machine, for iOS and Android. If you already operate an HTTPS endpoint, see [manual transport](cli-reference.md#manual-transport).
+This guide sets up otata with Tailscale on a Mac or Linux machine, for iOS and Android. If you already operate an HTTPS endpoint, see [manual transport](cli-reference.md#transport-use).
 
 ## 1. Tailscale on your phone
 

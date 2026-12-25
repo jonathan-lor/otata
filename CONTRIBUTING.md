@@ -1,6 +1,6 @@
 # Contributing
 
-otata needs Go 1.26.6 or newer, on macOS or Linux.
+otata needs Go 1.27.5 or newer, on macOS or Linux.
 
 ## Building
 
